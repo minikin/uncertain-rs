@@ -30,7 +30,7 @@ default = []
 parallel = ["rayon"]
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 criterion = { version = "0.8", features = ["html_reports"] }
 
 [[bench]]
